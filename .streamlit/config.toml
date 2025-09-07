@@ -1,0 +1,16 @@
+[theme]
+# Base can be "light" or "dark"
+base = "light"
+
+# Brand primary (from your logo)
+primaryColor = "#1E6BA8"
+
+# Page backgrounds and text
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F7FBFA"  # very light green tint
+textColor = "#0B1220"                 # high-contrast dark text
+
+# Global font ("sans serif", "serif", or "monospace")
+font = "sans serif"
+
+
